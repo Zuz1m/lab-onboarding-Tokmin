@@ -1,6 +1,7 @@
 ============================================
-       Диагностика компьютера
+       Диагностика и аудит компьютера
 ============================================
+Дата и время формирования: 01.12.2026 23:03:12
 
 Операционная система
 --------------------------------------------
@@ -21,183 +22,222 @@ AMD Eng Sample: 100-000000252-50_Y
 Размер диска: 222 ГБ
 Свободно на диске: 7 ГБ
 
-Установленные программы
+Проверка базового ПО для офисной работы
 --------------------------------------------
-FlClashX, версия 0.3.2+2026012301
+[РЕКОМЕНДАЦИЯ] Не обнаружен офисный пакет. Для работы с документами рекомендуется установить LibreOffice или Microsoft Office.
+[OK] Браузер: найдено - Microsoft Edge - компонент системы Windows, а не результат настройки
+[РЕКОМЕНДАЦИЯ] Не обнаружена программа для PDF. Для чтения документов рекомендуется установить Adobe Acrobat Reader или SumatraPDF.
+[OK] Архиватор: найдено - WinRAR 7.22 (64-разрядная)
+[OK] Антивирус: найдено - Microsoft Defender - встроенный компонент Windows, служба запущена
+
+Проверка ПО, не относящегося к базовым офисным задачам
+--------------------------------------------
+[ПРОВЕРИТЬ] Игровое ПО и игровые платформы:
+      - AJ139 PRO Gaming Mouse
+      - Epic Games Launcher
+      - Epic Online Services
+      - Microsoft GameInput
+      - Riot Vanguard
+      - Rockstar Games Launcher
+      - Rockstar Games SDK
+      - Steam
+      Примечание: Не относится к базовым офисным задачам, рекомендуется проверить необходимость.
+[ПРОВЕРИТЬ] Торрент-клиенты и файлообменные программы:
+      - qBittorrent
+      Примечание: Создают нагрузку на сеть и могут быть источником нежелательного ПО, рекомендуется проверить.
+[OK] Мессенджеры личного общения: не найдено
+[ПРОВЕРИТЬ] Инструменты развлечения и оформления:
+      - OBS Studio
+      - Soundpad Demo
+      - VLC media player
+      - Wallpaper Engine
+      Примечание: Для работы обычно не требуются, рекомендуется проверить необходимость.
+
+ВАЖНО: перечисленные выше результаты являются рекомендациями к
+проверке, а не указанием к удалению. Часть программ может быть
+установлена по согласованию с руководством или нужна для
+специфических задач. Решение принимает администратор.
+
+Итог проверки
+--------------------------------------------
+Проверено категорий: 9
+Выдано рекомендаций: 5
+Программ в списке: 174
+Отчёт сохранён: D:\client-check\pc_report.txt
+
+Приложение. Установленные программы
+--------------------------------------------
+������ ����������� Half-Life
+Adobe After Effects 2024
+Adobe Photoshop 2022
+AJ139 PRO Gaming Mouse
+AMD DVR64
+AMD Install Manager
+AMD Settings
 AMD Software
+AMD User Experience Program Installer
+AMD WVR64
+AULA F75
+Blood and Bacon
+BOMBANANA Demo
+Branding64
+Counter-Strike 2
+DARK SOULS™ II: Scholar of the First Sin
+DARK SOULS™: REMASTERED
+EA app
+ELDEN RING
+Epic Games Launcher
+Epic Online Services
 Equalizer APO
+FACEIT Anti-Cheat
+FlClashX, версия 0.3.2+2026012301
+Garry's Mod
+Half-Life 2
+Half-Life: Opposing Force
+Happ - Proxy Utility 4.1.1(602)
+Imo Messenger
+Intel(R) C++ Redistributables on Intel(R) 64
+IO Nova SE Driver V1.1
+Java 8 Update 511 (64-bit)
+Java Auto Updater
+Java(TM) SE Development Kit 26.0.2 (64-bit)
+KovaaK's
+Left 4 Dead 2
 Magic Bullet Suite
 Maxon Cinema 4D 2023
-VEGAS Pro 21.0
-Riot Vanguard
-Project Zomboid
-ELDEN RING
-OBS Studio
-Half-Life 2
-The Binding of Isaac: Rebirth
-Rust
-R.E.P.O.
-DARK SOULS™ II: Scholar of the First Sin
-Garry's Mod
-ShareX
-ROB RUN
-Wallpaper Engine
-Blood and Bacon
 MECCHA CHAMELEON
-BOMBANANA! Demo
-Half-Life: Opposing Force
-Left 4 Dead 2
-DARK SOULS™: REMASTERED
-PUBG: BATTLEGROUNDS
-Moonlighter
-Soundpad Demo
-Overcooked! 2
-Counter-Strike 2
-KovaaK's
-VLC media player
-WinRAR 7.22 (64-разрядная)
-Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.40664
-Microsoft Visual C++ 2005 Redistributable - x64 8.0.56336 False
-AMD DVR64
-FACEIT Anti-Cheat
-Microsoft Visual C++ 2010 Redistributable - x64 10.0.40219
-AMD User Experience Program Installer
-Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.40649 False
-Microsoft Windows Application Compatibility Fix Database
-Microsoft .NET Runtime - 8.0.34 (x64)
-VEGAS Pro 21.0
-Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.0 False
-AMD WVR64
-Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.60610 False
-Microsoft Visual C++ 2008 Redistributable - x64 9.0.21022 False
-Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.61030
-Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.51106 False
-Happ - Proxy Utility 4.1.1(602)
-Branding64
-Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.4148 False
-Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729 False
-Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.40664
-Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.40660 False
-Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.51106 False
-Microsoft Windows Desktop Runtime - 8.0.34 (x64)
-Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161
 Microsoft .NET Host - 8.0.34 (x64)
-Microsoft Visual C++ 2005 Redistributable - x64 8.0.59192 False
-Microsoft Visual C++ 2005 Redistributable - x64 8.0.50727.42 False
-Microsoft Visual C++ 2022 X64 Additional Runtime - 14.51.36247
-Java 8 Update 511 (64-bit)
-Microsoft Build of OpenJDK  21.0.13.0.2+1 (x64)
-Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.60610 False
-TeamSpeak
-Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.17 False
-Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.5570 False
-Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.4048 False
-Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.21005 False
-Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.51.36247
-ViGEm Bus Driver
-AMD Settings
-Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.50727 False
-Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.21005 False
-Microsoft Visual C++ 2005 Redistributable - x64 8.0.51011 False
-Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.40649 False
-Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.50727 False
-Microsoft Visual C++ 2005 Redistributable - x64 8.0.61000
-Microsoft Visual C++ 2005 Redistributable - x64 8.0.50727.4053 False
-Microsoft Visual C++ 2008 Redistributable - x64 9.0.21022.218 False
-EA app
-Java(TM) SE Development Kit 26.0.2 (64-bit)
-Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.40660 False
-Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.61030
-Microsoft Visual C++ 2008 Redistributable - x64 9.0.21022.0 False
 Microsoft .NET Host FX Resolver - 8.0.34 (x64)
-Epic Games Launcher
-Microsoft Visual C++ 2008 Redistributable - x64 9.0.30411 False
-AMD Install Manager
-Microsoft Visual C++ 2010 Redistributable - x64 10.0.30319 False
-Microsoft GameInput
-RyzenMasterSDK
-Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.4148.0 False
-Microsoft Visual C++ 2005 Redistributable - x64 8.0.57102 False
-Microsoft Visual C++ 2005 Redistributable - x64 8.0.58298 False
-Adobe After Effects 2024
-������ ����������� Half-Life
+Microsoft .NET Runtime - 8.0.34 (x64)
+Microsoft Build of OpenJDK  21.0.13.0.2+1 (x64)
 Microsoft Edge
 Microsoft Edge WebView2 Runtime
-Adobe Photoshop 2022
-qBittorrent
-Rockstar Games Launcher
-Rockstar Games SDK
-Steam
-UXP WebView Support
-Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.4148.0 False
-Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.40664 False Eng
-Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501 False Eng
-Microsoft Visual C++ 2005 Redistributable - x86 8.0.58299 False
-Microsoft Visual C++ v14 Redistributable (x64) - 14.51.36247
-Microsoft Visual C++ 2013 x86 Minimum Runtime - 12.0.21005 False
-Microsoft Visual C++ 2010 Redistributable - x86 10.0.30319 False
-Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501 False
-Удалить multipack
-Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.4148 False
-AULA F75
-XVM, версия 14.0.0.0009
-Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.50727 False
-Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030 False Eng
-Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729 False
-Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.60610 False
-Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.40664
-Java Auto Updater
-Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.51.36247
-Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.0 False
-Microsoft Visual C++ 2022 X86 Additional Runtime - 14.51.36247
-AJ139 PRO Gaming Mouse
-Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.4048 False
-Microsoft Visual C++ 2008 Redistributable - x86 9.0.30411 False
-Удалить multipack
-EA app
-Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.51106 False
-Microsoft Visual C++ 2005 Redistributable - x86 8.0.61001
-Microsoft Visual C++ 2005 Redistributable - x86 8.0.56336 False
+Microsoft GameInput
+Microsoft Visual C++ 2005 Redistributable - x64 8.0.50727.4053 False
+Microsoft Visual C++ 2005 Redistributable - x64 8.0.50727.42 False
+Microsoft Visual C++ 2005 Redistributable - x64 8.0.51011 False
+Microsoft Visual C++ 2005 Redistributable - x64 8.0.56336 False
+Microsoft Visual C++ 2005 Redistributable - x64 8.0.57102 False
+Microsoft Visual C++ 2005 Redistributable - x64 8.0.58298 False
+Microsoft Visual C++ 2005 Redistributable - x64 8.0.59192 False
+Microsoft Visual C++ 2005 Redistributable - x64 8.0.61000
 Microsoft Visual C++ 2005 Redistributable - x86 8.0.50727.4053 False
-Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.40660 False
-Microsoft Visual C++ 2013 x86 Minimum Runtime - 12.0.40664
-Microsoft Visual C++ 2005 Redistributable - x86 8.0.59193 False
-Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.5570 False
-Realtek Ethernet Controller Driver
-Epic Online Services
-Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.60610
-Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.17 False
-Microsoft Visual C++ v14 Redistributable (x86) - 14.51.36247
-Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161
-Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.40664 False Eng
+Microsoft Visual C++ 2005 Redistributable - x86 8.0.50727.42 False
 Microsoft Visual C++ 2005 Redistributable - x86 8.0.51011 False
+Microsoft Visual C++ 2005 Redistributable - x86 8.0.56336 False
+Microsoft Visual C++ 2005 Redistributable - x86 8.0.57103 False
+Microsoft Visual C++ 2005 Redistributable - x86 8.0.58299 False
+Microsoft Visual C++ 2005 Redistributable - x86 8.0.59193 False
+Microsoft Visual C++ 2005 Redistributable - x86 8.0.61001
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.21022 False
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.21022.0 False
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.21022.218 False
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30411 False
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729 False
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.0 False
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.17 False
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.4048 False
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.4148 False
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.4148.0 False
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.5570 False
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.6161
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.21022 False
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.21022.0 False
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.21022.218 False
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30411 False
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729 False
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.0 False
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.17 False
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.4048 False
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.4148 False
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.4148.0 False
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.5570 False
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.6161
+Microsoft Visual C++ 2010 Redistributable - x64 10.0.30319 False
+Microsoft Visual C++ 2010 Redistributable - x64 10.0.40219
+Microsoft Visual C++ 2010 Redistributable - x86 10.0.30319 False
+Microsoft Visual C++ 2010 Redistributable - x86 10.0.40219
 Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.60610
 Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.61030
-Microsoft Visual C++ 2005 Redistributable - x86 8.0.50727.42 False
-PVZ Garden Warfare
-Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.40649 False
-Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.61030
-Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.30501 False
-IO Nova SE Driver V1.1
-Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.61030
-Plants vs Zombies GW2
 Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.61030 False Eng
-Imo Messenger
+Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.60610
+Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030
+Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030 False Eng
+Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.50727 False
+Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.51106 False
+Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.60610 False
+Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.61030
+Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.50727 False
+Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.51106 False
+Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.60610 False
+Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.61030
+Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.50727 False
+Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.51106 False
+Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.60610 False
+Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.61030
+Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.50727 False
+Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.51106 False
+Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.60610 False
+Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.61030
+Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501 False
+Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501 False Eng
+Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.40664
+Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.40664 False Eng
+Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.30501 False
+Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.30501 False Eng
 Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.40664
+Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.40664 False Eng
+Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.21005 False
+Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.40649 False
+Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.40660 False
+Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.40664
+Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.21005 False
+Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.40649 False
+Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.40660 False
+Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.40664
+Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.21005 False
+Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.40649 False
+Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.40660 False
 Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.40664
-Microsoft Visual C++ 2005 Redistributable - x86 8.0.57103 False
-Microsoft Visual C++ 2008 Redistributable - x86 9.0.21022.0 False
-Microsoft Windows Desktop Runtime - 8.0.34 (x64)
+Microsoft Visual C++ 2013 x86 Minimum Runtime - 12.0.21005 False
 Microsoft Visual C++ 2013 x86 Minimum Runtime - 12.0.40649 False
 Microsoft Visual C++ 2013 x86 Minimum Runtime - 12.0.40660 False
-Microsoft Visual C++ 2008 Redistributable - x86 9.0.21022.218 False
-Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.60610 False
-Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.51106 False
-Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030
-Microsoft Visual C++ 2010 Redistributable - x86 10.0.40219
+Microsoft Visual C++ 2013 x86 Minimum Runtime - 12.0.40664
+Microsoft Visual C++ 2022 X64 Additional Runtime - 14.51.36247
+Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.51.36247
+Microsoft Visual C++ 2022 X86 Additional Runtime - 14.51.36247
+Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.51.36247
+Microsoft Visual C++ v14 Redistributable (x64) - 14.51.36247
+Microsoft Visual C++ v14 Redistributable (x86) - 14.51.36247
+Microsoft Windows Application Compatibility Fix Database
+Microsoft Windows Desktop Runtime - 8.0.34 (x64)
+Moonlighter
+OBS Studio
+Overcooked 2
+Plants vs Zombies GW2
+Project Zomboid
+PUBG: BATTLEGROUNDS
+PVZ Garden Warfare
+qBittorrent
+R.E.P.O.
 Realtek Audio Driver
-Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.30501 False Eng
-Intel(R) C++ Redistributables on Intel(R) 64
-Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.21005 False
-Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.50727 False
-Microsoft Visual C++ 2008 Redistributable - x86 9.0.21022 False
+Realtek Ethernet Controller Driver
+Riot Vanguard
+ROB RUN
+Rockstar Games Launcher
+Rockstar Games SDK
+Rust
+RyzenMasterSDK
+ShareX
+Soundpad Demo
+Steam
+TeamSpeak
+The Binding of Isaac: Rebirth
+UXP WebView Support
+VEGAS Pro 21.0
+ViGEm Bus Driver
+VLC media player
+Wallpaper Engine
+WinRAR 7.22 (64-разрядная)
+XVM, версия 14.0.0.0009
+Удалить multipack
